@@ -53,7 +53,7 @@ class ProfilePage extends StatelessWidget {
                     radius: 70,
                     backgroundColor: Colors.grey,
                     backgroundImage: const NetworkImage(
-                    'https://media.licdn.com/dms/image/v2/D5603AQF48h6pdZ7pGw/profile-displayphoto-scale_100_100/B56aCa9yRcGcAc-/0/1789306285846?e=1795046400&v=beta&t=jkfL2zt5Jo4On8G5ghXanAftVNOAWL34VH9nSaUNgq4', // Ganti dengan link foto aslimu di sini
+                    'https://lh3.googleusercontent.com/a/ACg8ocKAnbNiahUgJF7D545goJD0u7H5tMFKctFJf9o6wfE-wGfVhBAW=s192-c-mo', 
                      ),
 
                      

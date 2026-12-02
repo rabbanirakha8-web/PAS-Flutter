@@ -15,19 +15,15 @@ var teamList = <Team>[].obs;
 
    void fetchTeam() async {
     try {
-      
-      
-      final url = Uri.parse(' https://www.thesportsdb.com/api/v1/json/123/search_all_teams.php?l=English%20Premier%20League');
+      final url = Uri.parse('https://www.thesportsdb.com/api/v1/json/123/search_all_teams.php?l=English%20Premier%20League');
 
 
       final response = await http.get(url);
       
       if (response.statusCode == 200) {
-
-        Get.snackbar("berhasil memuat data gadget", "Data gadget berhasil dimuat");
-        
-       
-        teamList.value = premierLeagueModelFromJson(response.body) as List<Team>;
+        final data = premierLeagueModelFromJson(response.body);
+        teamList.assignAll(data.teams);
+        // teamList.value = premierLeagueModelFromJson(response.body) as List<Team>;
       } else {
         Get.snackbar("gagal", "cek internet connection");
       }

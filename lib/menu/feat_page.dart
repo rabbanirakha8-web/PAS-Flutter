@@ -33,12 +33,7 @@ class FeatPage extends StatelessWidget {
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                 ),
-                 subtitle: Text(teams.strStadium),
-                
-
-               
-                
-//         
+                 subtitle: Text(teams.strStadium),       
               ),
             );
           },

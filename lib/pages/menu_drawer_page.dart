@@ -32,7 +32,7 @@ class MenuDrawerPage extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.end,
                 children: const [
                   Text(
-                    'Navigation',
+                    'Navigation Menu',
                     style: TextStyle(
                       color: Colors.white,
                       fontSize: 24,
@@ -77,7 +77,6 @@ class MenuDrawerPage extends StatelessWidget {
         ),
       ),
     );
-
 
   }
 }
